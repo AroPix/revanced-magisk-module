@@ -1,6 +1,6 @@
 {
-  "version": "v8.2.1.1030128190 (patches 2.0.0.mpp)",
-  "versionCode": 35,
-  "zipUrl": "https://github.com/AroPix/revanced-magisk-module/releases/download/35/googlephotos-revanced-module-v8.2.1.1030128190-all.zip",
+  "version": "v8.2.1.1030128190 (patches 2.0.1.mpp)",
+  "versionCode": 36,
+  "zipUrl": "https://github.com/AroPix/revanced-magisk-module/releases/download/36/googlephotos-revanced-module-v8.2.1.1030128190-all.zip",
   "changelog": "https://raw.githubusercontent.com/AroPix/revanced-magisk-module/update/build.md"
 }
